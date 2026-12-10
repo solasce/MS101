@@ -1,2 +1,2 @@
 # MS101
-MS101 - grup project
+MS101 - group project
